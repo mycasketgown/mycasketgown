@@ -1,3 +1,7 @@
+<img width="2048" height="101" alt="tumblr_5320d5cb36ec74644463d03dae62959b_232cb241_2048" src="https://github.com/user-attachments/assets/fae50f40-51db-4345-9a57-36f505a50d6c" />
+
+---
+
 <p align="center"> peace will win, fear will lose <img width="20" height="20" alt="tumblr_8c6ef18d5f00fd1a536f32c91a42fe4b_368d15f6_75" src="https://github.com/user-attachments/assets/4e501f11-bbdc-408c-9e0f-374d5e53163b" />
 
 <p align="center">
@@ -10,4 +14,6 @@
 <p align="center"> <img width="299" height="62" alt="tumblr_0fde4f24d3236838f95e9ccd0a7e0a33_fb0ec737_1280" src="https://github.com/user-attachments/assets/33b86e6c-654f-4f98-b0ee-68bb841cb939" />
 <p align="center"> <img width="202" height="117" alt="dazicb1-a65b29e3-08e2-47c1-8596-075e7873927a" src="https://github.com/user-attachments/assets/a2ac543f-952d-4c90-9c33-1de196c4a37a" /> <img width="202" height="117" alt="kaomoji" src="https://github.com/user-attachments/assets/47021b08-9f36-488a-a876-c151e3b98a57" />
 
+---
 
+<img width="2048" height="101" alt="tumblr_2f96142fb35fad12097278f3024ab847_d37ca65e_2048" src="https://github.com/user-attachments/assets/a2c7554f-4565-433c-a66b-73a40e967531" />
