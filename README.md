@@ -4,4 +4,6 @@
   </a>
 </p>
 
-<p align="center"> <img width="186" height="104" alt="alien" src="https://github.com/user-attachments/assets/2e3eea12-5a7e-4b7f-84a8-b09a17aab4cb" /> <img width="186" height="104" alt="cateeper" src="https://github.com/user-attachments/assets/d25c1a94-55c4-4ea9-9046-6e3c0de86719" />
+
+<p align="center"> <img width="299" height="62" alt="tumblr_0fde4f24d3236838f95e9ccd0a7e0a33_fb0ec737_1280" src="https://github.com/user-attachments/assets/33b86e6c-654f-4f98-b0ee-68bb841cb939" />
+<p align="center"> <img width="202" height="117" alt="dazicb1-a65b29e3-08e2-47c1-8596-075e7873927a" src="https://github.com/user-attachments/assets/a2ac543f-952d-4c90-9c33-1de196c4a37a" />
