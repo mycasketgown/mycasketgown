@@ -1,3 +1,16 @@
+<div align="center">
+<details>
+<summary>*jingles keys*   <img width="25" height="25" alt="blue13" src="https://github.com/user-attachments/assets/bbf8a87a-a5c5-4bd2-a806-abea9240b66f" /></summary>
+Hii! I go by Crowley or Eddie. I am mainly offtab on pony town so if you want to interact please w2i! :D
+
+I love making friends! Interact plsplspsls I dont bite I promise
+
+My discord is "crowlev" if you'd like to friend me! :^]
+  
+if you're 18+ please keep convos casual or dni ! ^^
+</details>
+</div>
+
 <img width="2048" height="101" alt="tumblr_5320d5cb36ec74644463d03dae62959b_232cb241_2048" src="https://github.com/user-attachments/assets/fae50f40-51db-4345-9a57-36f505a50d6c" />
 
 ---
