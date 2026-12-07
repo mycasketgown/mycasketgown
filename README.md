@@ -2,7 +2,7 @@
 
 ---
 
-<p align="center"> peace will win, fear will lose <img width="20" height="20" alt="tumblr_8c6ef18d5f00fd1a536f32c91a42fe4b_368d15f6_75" src="https://github.com/user-attachments/assets/4e501f11-bbdc-408c-9e0f-374d5e53163b" />
+<p align="center"> <img width="507" height="40.5" alt="blackgoth-regular (2)" src="https://github.com/user-attachments/assets/2e22fc62-0355-409e-a0e2-32332e8f85d0" /> <img width="40" height="40" alt="tumblr_8c6ef18d5f00fd1a536f32c91a42fe4b_368d15f6_75" src="https://github.com/user-attachments/assets/4e501f11-bbdc-408c-9e0f-374d5e53163b" />
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31r2ko6t7hvaxu3ghj54eht4jkvi&redirect=true">
