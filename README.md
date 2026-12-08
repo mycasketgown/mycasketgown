@@ -10,7 +10,7 @@ if you're 18+ please keep convos casual or dni ! ^^
 </details>
 </div>
 
-<img width="2048" height="101" alt="tumblr_5320d5cb36ec74644463d03dae62959b_232cb241_2048" src="https://github.com/user-attachments/assets/fae50f40-51db-4345-9a57-36f505a50d6c" />
+<img width="2048" height="102" alt="tumblr_d6dd9c6c796389ea205d907a4a9f9f13_bb9a43ae_2048" src="https://github.com/user-attachments/assets/cb48715e-e502-4544-aa31-c0177742c579" />
 
 ---
 
@@ -28,4 +28,4 @@ if you're 18+ please keep convos casual or dni ! ^^
 
 ---
 
-<img width="2048" height="101" alt="tumblr_2f96142fb35fad12097278f3024ab847_d37ca65e_2048" src="https://github.com/user-attachments/assets/a2c7554f-4565-433c-a66b-73a40e967531" />
+<img width="2048" height="102" alt="tumblr_d6dd9c6c796389ea205d907a4a9f9f13_bb9a43ae_2048" src="https://github.com/user-attachments/assets/cb48715e-e502-4544-aa31-c0177742c579" />
