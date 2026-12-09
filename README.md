@@ -31,4 +31,4 @@ if you're 18+ please keep convos casual or dni ! ^^
 <br />
 <br />
 
-<img width="2048" height="102" alt="tumblr_d6dd9c6c796389ea205d907a4a9f9f13_bb9a43ae_2048" src="https://github.com/user-attachments/assets/cb48715e-e502-4544-aa31-c0177742c579" />
+<div align="center"><img width="400" height="32" alt="tumblr_c319b9cd4f508ea311c3c31d1ce82206_86a3d3e9_400" src="https://github.com/user-attachments/assets/84e522d6-9371-4596-a115-453d2c5277e9" />
