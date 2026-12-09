@@ -1,6 +1,6 @@
 <div align="center">
 <details>
-<summary>*jingles keys*   <img width="25" height="25" alt="blue13" src="https://github.com/user-attachments/assets/bbf8a87a-a5c5-4bd2-a806-abea9240b66f" /></summary>
+<summary>*jingles keys*   <img width="20" height="20" alt="5LcIJPs" src="https://github.com/user-attachments/assets/9f223841-e2a9-424e-8031-4527bcae1959" /></summary>
 Hiee!! I go by Crowley or Edward. I am mainly offtab on pony town so please w2i! :D || please dnc aswell <3 
 
 I love making friends! Interact plsplspls I dont bite I promise :^]
