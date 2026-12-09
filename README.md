@@ -13,7 +13,7 @@
 
 <div align="center">
 <details>
-<summary>*jingles keys*   <img width="20" height="20" alt="5LcIJPs" src="https://github.com/user-attachments/assets/9f223841-e2a9-424e-8031-4527bcae1959" /></summary>
+<summary>*jingles keys*   <img width="20" height="20" alt="zVobyPF" src="https://github.com/user-attachments/assets/e3e8a512-fe19-4930-a8a7-5b55a9b647fd" /></summary>
 Hiee!! I go by Crowley or Edward. I am mainly offtab on pony town so please w2i! :D || please dnc aswell <3 
 
 I love making friends! Interact plsplspls I dont bite I promise :^]
@@ -23,6 +23,7 @@ if you're 18+ please keep convos casual or dni ! ^^
 </details>
 </div>
 <br />
+<div align="center"><img width="400" height="225" alt="tumblr_mwhcv6Miuv1s5yfsmo1_400" src="https://github.com/user-attachments/assets/5dc77e14-ed7c-4cc9-8ded-8c80d83e2624" />
 <br />
 
 <p align="center"><img width="101" height="58.5" alt="dazicb1-a65b29e3-08e2-47c1-8596-075e7873927a" src="https://github.com/user-attachments/assets/a2ac543f-952d-4c90-9c33-1de196c4a37a" /><img width="299" height="62" alt="tumblr_0fde4f24d3236838f95e9ccd0a7e0a33_fb0ec737_1280" src="https://github.com/user-attachments/assets/33b86e6c-654f-4f98-b0ee-68bb841cb939" /><img width="101" height="58.8" alt="kaomoji" src="https://github.com/user-attachments/assets/47021b08-9f36-488a-a876-c151e3b98a57" />
