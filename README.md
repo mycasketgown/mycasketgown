@@ -9,7 +9,7 @@
 <br />
 <br />
 
-<p align="center"> <img width="507" height="40.5" alt="blackgoth-regular (2)" src="https://github.com/user-attachments/assets/2e22fc62-0355-409e-a0e2-32332e8f85d0" /> <img width="40" height="40" alt="tumblr_8c6ef18d5f00fd1a536f32c91a42fe4b_368d15f6_75" src="https://github.com/user-attachments/assets/4e501f11-bbdc-408c-9e0f-374d5e53163b" />
+<p align="center"> <img width="150" height="20" alt="dgtbvk0-d05f7bb2-9e6b-4722-93a2-2039869b482c" src="https://github.com/user-attachments/assets/b69a4b42-dae7-4a70-a6cb-2f3638ce97ab" />
 
 <div align="center">
 <details>
