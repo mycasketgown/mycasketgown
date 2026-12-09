@@ -32,6 +32,3 @@ if you're 18+ please keep convos casual or dni ! ^^
 <br />
 
 <img width="2048" height="102" alt="tumblr_d6dd9c6c796389ea205d907a4a9f9f13_bb9a43ae_2048" src="https://github.com/user-attachments/assets/cb48715e-e502-4544-aa31-c0177742c579" />
-
-
-
