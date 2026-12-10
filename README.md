@@ -9,7 +9,7 @@
 <br />
 <br />
 
-<p align="center"> <img width="150" height="20" alt="dgtbvk0-d05f7bb2-9e6b-4722-93a2-2039869b482c" src="https://github.com/user-attachments/assets/b69a4b42-dae7-4a70-a6cb-2f3638ce97ab" />
+<div align="center"><img width="300" height="40" alt="feelthesaturation" src="https://github.com/user-attachments/assets/df667c9a-4749-49f3-8f16-fe1541460604" />
 
 <div align="center">
 <details>
