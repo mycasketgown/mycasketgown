@@ -15,7 +15,7 @@ I am mainly offtab on pony town so please w2i! :D
 
 please dnc & I dont mind c+h
 
-I love making friends! Interact plsplspls <img width="99" height="56" alt="kaomoji" src="https://github.com/user-attachments/assets/e45f36a0-fc93-4a82-9a3b-8342e7da0f3e" />
+I love making friends! Interact plsplspls
   
 if you're -13 or 18+ please keep convos casual or dni ! ^^
 
