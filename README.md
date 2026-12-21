@@ -6,7 +6,7 @@
   </a>
 </p>
   
-<div align="center"><img width="400" height="92" alt="image" src="https://github.com/user-attachments/assets/52280005-0502-4e39-bfb7-aad9b3c041de" />
+<div align="center"><img width="400" alt="image" src="https://github.com/user-attachments/assets/52280005-0502-4e39-bfb7-aad9b3c041de" />
 
 <div align="center">
 <details>
