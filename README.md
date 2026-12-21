@@ -14,13 +14,13 @@
 <div align="center">
 <details>
 <summary>*jingles keys*</summary>
-Hii!! I go by Crowley or Edward. I am mainly offtab on pony town so please w2i! :D 
+I am mainly offtab on pony town so please w2i! :D 
 
 please dnc & I dont mind c+h
 
 I love making friends! Interact plsplspls I dont bite I promise :^]
   
-if you're 18+ please keep convos casual or dni ! ^^
+if you're -13 or 18+ please keep convos casual or dni ! ^^
 
 </details>
 </div>
