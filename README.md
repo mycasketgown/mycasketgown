@@ -2,13 +2,11 @@
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31r2ko6t7hvaxu3ghj54eht4jkvi&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r2ko6t7hvaxu3ghj54eht4jkvi&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r2ko6t7hvaxu3ghj54eht4jkvi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false">
   </a>
 </p>
-  
-<div align="center"><img width="400" alt="image" src="https://github.com/user-attachments/assets/52280005-0502-4e39-bfb7-aad9b3c041de" />
 
-<div align="center">
+ <div align="center">
 <details>
 <summary>*jingles keys*</summary>
 I am mainly offtab on pony town so please w2i! :D 
@@ -20,4 +18,6 @@ I love making friends! Interact plsplspls
 if you're -13 or 18+ please keep convos casual or dni ! ^^
 
 </details>
-</div>
+</div> 
+<div align="center"><img width="400" alt="image" src="https://github.com/user-attachments/assets/52280005-0502-4e39-bfb7-aad9b3c041de" />
+
